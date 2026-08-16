@@ -36,4 +36,3 @@ The project is organized as a reusable data-analysis pipeline that separates dat
 ## Objective
 
 The main objective of EcomPulse Analytics is to transform raw e-commerce transaction data into reliable and understandable business insights. The project demonstrates practical skills in data preprocessing, exploratory analysis, data visualization, validation, and dashboard development while providing a structured foundation for further business analysis.
-# Sales_Ecommerce_Analysis
